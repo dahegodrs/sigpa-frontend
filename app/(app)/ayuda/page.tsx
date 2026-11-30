@@ -16,12 +16,15 @@ import AppShell from '@/components/layout/app-shell';
 interface Seccion { id: string; label: string; roles: string[] }
 
 const SECCIONES: Seccion[] = [
-  { id: 'inicio-rapido', label: 'Inicio Rápido', roles: ['Administrador', 'Dependencia', 'Consulta', 'Gerencia', 'Solicitante'] },
-  { id: 'admin', label: 'Administrador', roles: ['Administrador'] },
-  { id: 'vehiculos-docs', label: 'Vehículos y Documentos', roles: ['Administrador', 'Dependencia', 'Consulta'] },
-  { id: 'dependencia', label: 'Mi Dependencia', roles: ['Administrador', 'Dependencia'] },
+  { id: 'inicio-rapido',   label: 'Inicio Rápido',       roles: ['Administrador', 'Dependencia', 'Consulta', 'Gerencia', 'Solicitante'] },
+  { id: 'dashboard',       label: 'Dashboard',           roles: ['Administrador', 'Dependencia', 'Consulta', 'Gerencia'] },
+  { id: 'vehiculos-docs',  label: 'Vehículos y Docs',    roles: ['Administrador', 'Dependencia', 'Consulta'] },
+  { id: 'alertas',         label: 'Alertas',             roles: ['Administrador', 'Dependencia', 'Consulta', 'Gerencia'] },
+  { id: 'programacion',    label: 'Programación',        roles: ['Administrador', 'Dependencia', 'Consulta', 'Gerencia'] },
+  { id: 'reportes',        label: 'Reportes',            roles: ['Administrador', 'Consulta', 'Gerencia'] },
+  { id: 'admin',           label: 'Administración',      roles: ['Administrador'] },
   { id: 'solicitar-vehiculo', label: 'Solicitar Vehículo', roles: ['Administrador', 'Solicitante'] },
-  { id: 'mis-solicitudes', label: 'Mis Solicitudes', roles: ['Administrador', 'Solicitante'] },
+  { id: 'mis-solicitudes', label: 'Mis Solicitudes',     roles: ['Administrador', 'Solicitante'] },
 ];
 
 // ── CSS embebido para el render del HTML ──────────────────────────────────
