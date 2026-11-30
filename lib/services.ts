@@ -218,6 +218,23 @@ export const vencimientosService = {
     ),
 };
 
+// ── Manual de usuario / Ayuda ──────────────────────────────────────────────
+export interface HelpContent {
+  id: number;
+  section_id: string;
+  title: string;
+  content: string;
+  updated_by?: number | null;
+  updated_at: string;
+  created_at: string;
+}
+
+export const helpService = {
+  obtener: (sectionId: string) => api.get<HelpContent>(`/help-content/${sectionId}`),
+  actualizar: (sectionId: string, content: string) =>
+    api.put<{ actualizado: boolean }>(`/help-content/${sectionId}`, { content }),
+};
+
 export const plantillaCorreoService = {
   obtenerSolicitudVehiculo: () => api.get<PlantillaSolicitud>('/plantillas-correo/solicitud-vehiculo'),
   guardarSolicitudVehiculo: (data: PlantillaSolicitud) =>

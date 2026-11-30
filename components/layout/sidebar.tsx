@@ -12,6 +12,7 @@ import DescriptionOutlinedIcon from '@mui/icons-material/DescriptionOutlined';
 import NotificationsIcon from '@mui/icons-material/NotificationsOutlined';
 import AssessmentIcon from '@mui/icons-material/AssessmentOutlined';
 import AdminPanelSettingsIcon from '@mui/icons-material/AdminPanelSettingsOutlined';
+import HelpOutlineIcon from '@mui/icons-material/HelpOutline';
 import LogoutIcon from '@mui/icons-material/Logout';
 import CalendarMonthOutlinedIcon from '@mui/icons-material/CalendarMonthOutlined';
 import AddCircleOutlineIcon from '@mui/icons-material/AddCircleOutline';
@@ -33,6 +34,7 @@ const ITEMS_NAV = [
   { label: 'Programación', href: '/programaciones', icon: CalendarMonthOutlinedIcon, roles: ['Administrador', 'Dependencia', 'Consulta', 'Gerencia'], badge: null },
   { label: 'Reportes', href: '/reportes', icon: AssessmentIcon, roles: ['Administrador', 'Consulta', 'Gerencia'], badge: null },
   { label: 'Administración', href: '/admin', icon: AdminPanelSettingsIcon, roles: ['Administrador'], badge: null },
+  { label: 'Ayuda', href: '/ayuda', icon: HelpOutlineIcon, roles: ['Administrador', 'Dependencia', 'Consulta', 'Gerencia', 'Solicitante'], badge: null },
   // El rol "Solicitante" es de acceso reducido — solo puede pedir un
   // vehículo y ver el estado de lo que ya pidió, sin ver el resto del
   // sistema (dashboard, flota completa, documentos, etc.).
