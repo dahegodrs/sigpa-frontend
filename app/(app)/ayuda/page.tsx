@@ -20,6 +20,8 @@ const SECCIONES: Seccion[] = [
   { id: 'admin', label: 'Administrador', roles: ['Administrador'] },
   { id: 'vehiculos-docs', label: 'Vehículos y Documentos', roles: ['Administrador', 'Dependencia', 'Consulta'] },
   { id: 'dependencia', label: 'Mi Dependencia', roles: ['Administrador', 'Dependencia'] },
+  { id: 'solicitar-vehiculo', label: 'Solicitar Vehículo', roles: ['Administrador', 'Solicitante'] },
+  { id: 'mis-solicitudes', label: 'Mis Solicitudes', roles: ['Administrador', 'Solicitante'] },
 ];
 
 // ── CSS embebido para el render del HTML ──────────────────────────────────
